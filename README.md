@@ -65,7 +65,7 @@ Test the game's performance on a physical Meta Quest headset using the Unity Pro
 
 ## AI Tools Used
 
-**Claude (Anthropic) was used as coding assistant and troubleshooting tool throughout the development process.
+**Claude (Anthropic)** was used as coding assistant and troubleshooting tool throughout the development process.
 
 It was used to: 
 
